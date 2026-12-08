@@ -64,7 +64,7 @@
     },
     "dependencies": {
         "pdf-to-png-converter": "~4.3.0",
-        "png-visual-compare": "~7.2.1"
+        "png-visual-compare": "~8.0.0"
     },
     "devDependencies": {
         "@types/node": "^26.6.6",
